@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FastTry Pro+</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="popup">
+        <div class="header">
+            <h2 id="greeting">👋 Welcome</h2>
+            <label class="toggle-switch">
+                <input type="checkbox" id="darkModeToggle" />
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="buttons">
+            <button id="copyUrlBtn">📋 Copy Page URL</button>
+            <button id="openFasttryBtn">🌐 Visit FastTry</button>
+        </div>
+        <div class="tracker-section">
+            <h3>⏱️ Time Tracker</h3>
+            <input type="text" id="taskName" placeholder="What are you working on?" />
+            <div class="timer-display" id="timerDisplay">00:00:00</div>
+            <button id="startTimerBtn">▶️ Start</button>
+            <button id="stopTimerBtn" disabled>⏹️ Stop</button>
+        </div>
+
+        <div class="note-section">
+            <textarea id="noteInput" placeholder="Write a note..."></textarea>
+            <small id="charCount" style="color:#ccc; display:block; margin-top:4px;">1500 characters left</small>
+            <div class="note-tools">
+                <button id="saveNoteBtn">💾 Save Note</button>
+            </div>
+            <div id="savedNote"></div>
+        </div>
+
+        <div id="response" class="toast"></div>
+        <div id="lastSession"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

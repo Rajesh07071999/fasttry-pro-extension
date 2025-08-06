@@ -12,6 +12,7 @@ A premium Chrome extension by **Rajesh Kumar** that combines:
 - 🌓 Dark Mode toggle
 - 💬 Daily Quote (ZenQuotes API)
 
+
 ## 🔧 Features
 
 - Auto & manual note saving
